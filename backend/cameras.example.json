@@ -1,0 +1,24 @@
+{
+  "cameras": [
+    {
+      "id": "cam1",
+      "name": "Front Gate",
+      "rtsp": "rtsp://admin:Pcsge8394@192.168.1.5:554/Streaming/Channels/101"
+    },
+    {
+      "id": "cam2",
+      "name": "Parking",
+      "rtsp": "rtsp://admin:Pcsge8394@192.168.1.5:554/Streaming/Channels/201"
+    },
+    {
+      "id": "cam3",
+      "name": "Backyard",
+      "rtsp": "rtsp://admin:Pcsge8394@192.168.1.5:554/Streaming/Channels/301"
+    },
+    {
+      "id": "cam4",
+      "name": "Entrance",
+      "rtsp": "rtsp://admin:Pcsge8394@192.168.1.5:554/Streaming/Channels/401"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+opencv-python-headless>=4.8
+numpy>=1.24
+requests>=2.31
+ultralytics>=8.3
